@@ -1,0 +1,15 @@
+@using terminal
+
+fun calculator(int a, int b) -> (int x, int y);
+
+int main()
+{
+    terminal.log("Sum: %d \n", calculator(2, 4)[0]);
+    terminal.log("Sub: %d \n", calculator(2, 4)[1]);
+    return 0;
+}
+
+calculator {
+    return (a + b) as x;
+    return (a - b) as y;
+}
